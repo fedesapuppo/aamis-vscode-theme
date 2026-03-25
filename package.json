@@ -1,0 +1,45 @@
+{
+  "name": "aamis-omarchy",
+  "displayName": "Aamis",
+  "description": "Near-black canvas, creamy text, warm amber highlights — a dark theme born from the Omarchy Aamis terminal palette",
+  "version": "1.0.0",
+  "publisher": "FedericoSapuppo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "color-theme",
+    "aamis",
+    "omarchy",
+    "warm",
+    "amber"
+  ],
+  "galleryBanner": {
+    "color": "#0f0f0f",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fedesapuppo/aamis-vscode-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/fedesapuppo/aamis-vscode-theme/issues"
+  },
+  "homepage": "https://github.com/fedesapuppo/aamis-vscode-theme#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aamis",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aamis-color-theme.json"
+      }
+    ]
+  }
+}
